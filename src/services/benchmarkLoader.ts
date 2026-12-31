@@ -48,10 +48,6 @@ export const DOMAINS: Record<string, DomainConfig> = {
     route: "/retrieval",
     sourceLinks: [
       {
-        label: "mcp-llm-eval",
-        url: "https://github.com/berkayildi/mcp-llm-eval",
-      },
-      {
         label: "rag-on-azure",
         url: "https://github.com/berkayildi/rag-on-azure",
       },
@@ -92,10 +88,6 @@ export const DOMAINS: Record<string, DomainConfig> = {
     route: "/text-generation",
     sourceLinks: [
       {
-        label: "mcp-llm-eval",
-        url: "https://github.com/berkayildi/mcp-llm-eval",
-      },
-      {
         label: "mcp-content-pipeline",
         url: "https://github.com/berkayildi/mcp-content-pipeline",
       },
@@ -105,7 +97,7 @@ export const DOMAINS: Record<string, DomainConfig> = {
         id: "eval-gates",
         name: "Eval Gates",
         description:
-          "CI/CD quality gates for LLM pipelines (mcp-llm-eval).",
+          "CI/CD quality gates for LLM pipelines.",
         summaryPath: "text-generation/eval-gates-summary.json",
         benchmarkPath: "text-generation/eval-gates-benchmark.json",
       },
